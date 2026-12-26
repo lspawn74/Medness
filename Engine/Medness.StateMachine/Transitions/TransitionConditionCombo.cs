@@ -6,7 +6,7 @@
 
         public bool Execute()
         {
-            bool result = false;
+            bool result = true;
             foreach (var _condition in _conditions)
             {
                 switch (_condition.RelationalOperator)
